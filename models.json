@@ -240,6 +240,13 @@
   {
     "provider": "openrouter",
     "developer": "amazon",
+    "model_id": "amazon/ergo-1.0",
+    "release_date": "2026-12-01",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "amazon",
     "model_id": "amazon/nova-2-lite-v1",
     "release_date": "2025-11-29",
     "status": "active"
@@ -9041,6 +9048,13 @@
     "developer": "scaledown",
     "model_id": "scaledown/summarize",
     "release_date": "2026-10-13",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "scaledown",
+    "model_id": "scaledown/toolcall:free",
+    "release_date": "2026-12-01",
     "status": "active"
   },
   {
