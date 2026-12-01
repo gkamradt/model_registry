@@ -3747,6 +3747,13 @@
   {
     "provider": "openrouter",
     "developer": "inclusionai",
+    "model_id": "inclusionai/ling-3.2-air",
+    "release_date": "2026-11-25",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "inclusionai",
     "model_id": "inclusionai/ling-3.2-flash",
     "release_date": "2026-11-13",
     "status": "active"
@@ -9130,6 +9137,13 @@
   {
     "provider": "openrouter",
     "developer": "stepfun",
+    "model_id": "stepfun/step-5",
+    "release_date": "2026-11-30",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "stepfun",
     "model_id": "stepfun/step-5-preview",
     "release_date": "2026-10-08",
     "status": "active"
@@ -10012,8 +10026,29 @@
   {
     "provider": "openrouter",
     "developer": "~google",
+    "model_id": "~google/gemini-carbon-latest",
+    "release_date": "2026-11-30",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~google",
     "model_id": "~google/gemini-flash-latest",
     "release_date": "2026-04-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~google",
+    "model_id": "~google/gemini-hydrogen-latest",
+    "release_date": "2026-11-30",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~google",
+    "model_id": "~google/gemini-neon-latest",
+    "release_date": "2026-11-30",
     "status": "active"
   },
   {
@@ -10028,6 +10063,13 @@
     "developer": "~moonshotai",
     "model_id": "~moonshotai/kimi-latest",
     "release_date": "2026-04-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~moonshotai",
+    "model_id": "~moonshotai/kimi-pro-latest",
+    "release_date": "2026-11-30",
     "status": "active"
   },
   {
