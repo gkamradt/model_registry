@@ -3138,6 +3138,20 @@
   {
     "provider": "gemini",
     "developer": "google",
+    "model_id": "models/gemini-4-live",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
+    "model_id": "models/gemini-4-live-translate",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
     "model_id": "models/gemini-4-neon",
     "release_date": "9999-12-31",
     "status": "active"
@@ -9979,6 +9993,13 @@
     "developer": "z-ai",
     "model_id": "z-ai/glm-5.3:batch",
     "release_date": "2026-08-18",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "z-ai",
+    "model_id": "z-ai/glm-5.4",
+    "release_date": "2026-12-02",
     "status": "active"
   },
   {

@@ -2,32 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-01T21:46:16.564979+00:00</updated>
+  <updated>2026-12-02T17:09:37.797647+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:scaledown:scaledown/toolcall:free</id>
-    <title>openrouter - scaledown - scaledown/toolcall:free</title>
-    <updated>2026-12-01T21:46:16.565318+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: scaledown/toolcall:free&lt;br/&gt;Release Date: 2026-12-01&lt;br/&gt;Developer: scaledown&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.4</id>
+    <title>openrouter - z-ai - z-ai/glm-5.4</title>
+    <updated>2026-12-02T17:09:37.798072+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.4&lt;br/&gt;Release Date: 2026-12-02&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="scaledown" label="developer"/>
-    <category term="scaledown/toolcall:free" label="model_id"/>
-    <category term="2026-12-01" label="release_date"/>
+    <category term="z-ai" label="developer"/>
+    <category term="z-ai/glm-5.4" label="model_id"/>
+    <category term="2026-12-02" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-01T00:00:00+00:00</published>
+    <published>2026-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:amazon:amazon/ergo-1.0</id>
-    <title>openrouter - amazon - amazon/ergo-1.0</title>
-    <updated>2026-12-01T21:46:16.565036+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: amazon/ergo-1.0&lt;br/&gt;Release Date: 2026-12-01&lt;br/&gt;Developer: amazon&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="amazon" label="developer"/>
-    <category term="amazon/ergo-1.0" label="model_id"/>
-    <category term="2026-12-01" label="release_date"/>
+    <id>urn:model-registry:gemini:google:models/gemini-4-live-translate</id>
+    <title>gemini - google - models/gemini-4-live-translate</title>
+    <updated>2026-12-02T17:09:37.797970+00:00</updated>
+    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-4-live-translate&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
+    <category term="gemini" label="provider"/>
+    <category term="google" label="developer"/>
+    <category term="models/gemini-4-live-translate" label="model_id"/>
+    <category term="9999-12-31" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-01T00:00:00+00:00</published>
+    <published>9999-12-31T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:gemini:google:models/gemini-4-live</id>
+    <title>gemini - google - models/gemini-4-live</title>
+    <updated>2026-12-02T17:09:37.797699+00:00</updated>
+    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-4-live&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
+    <category term="gemini" label="provider"/>
+    <category term="google" label="developer"/>
+    <category term="models/gemini-4-live" label="model_id"/>
+    <category term="9999-12-31" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>9999-12-31T00:00:00+00:00</published>
   </entry>
 </feed>
