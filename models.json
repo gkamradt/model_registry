@@ -1675,6 +1675,13 @@
   {
     "provider": "openrouter",
     "developer": "deepseek",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "release_date": "2026-10-17",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "deepseek",
     "model_id": "deepseek/deepseek-v4.1-flash:batch",
     "release_date": "2026-09-10",
     "status": "active"
@@ -4491,6 +4498,13 @@
     "developer": "minimax",
     "model_id": "minimax/minimax-m3:free",
     "release_date": "2026-05-31",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "minimax",
+    "model_id": "minimax/minimax-m4",
+    "release_date": "2026-12-03",
     "status": "active"
   },
   {
@@ -8912,6 +8926,13 @@
   },
   {
     "provider": "openrouter",
+    "developer": "recursive",
+    "model_id": "recursive/flint-v1.1:free",
+    "release_date": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
     "developer": "reflection",
     "model_id": "reflection/beam-1.0-501b-a23b",
     "release_date": "2026-10-16",
@@ -9970,6 +9991,13 @@
   {
     "provider": "openrouter",
     "developer": "z-ai",
+    "model_id": "z-ai/glm-5.3-flash:tee",
+    "release_date": "2026-08-26",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "z-ai",
     "model_id": "z-ai/glm-5.3-flashx",
     "release_date": "2026-09-18",
     "status": "active"
@@ -10041,6 +10069,13 @@
     "provider": "openrouter",
     "developer": "~deepseek",
     "model_id": "~deepseek/deepseek-flash-latest",
+    "release_date": "2026-09-14",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~deepseek",
+    "model_id": "~deepseek/deepseek-flash-latest:tee",
     "release_date": "2026-09-14",
     "status": "active"
   },
@@ -10151,6 +10186,13 @@
   },
   {
     "provider": "openrouter",
+    "developer": "~recursive",
+    "model_id": "~recursive/flint-latest:free",
+    "release_date": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
     "developer": "~unbiased",
     "model_id": "~unbiased/pareto-latest",
     "release_date": "2026-10-13",
@@ -10167,6 +10209,13 @@
     "provider": "openrouter",
     "developer": "~z-ai",
     "model_id": "~z-ai/glm-flash-latest",
+    "release_date": "2026-08-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~z-ai",
+    "model_id": "~z-ai/glm-flash-latest:tee",
     "release_date": "2026-08-27",
     "status": "active"
   },
