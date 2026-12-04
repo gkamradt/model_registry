@@ -2,92 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-03T18:57:40.972166+00:00</updated>
+  <updated>2026-12-04T18:35:51.058503+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.3-flash:tee</id>
-    <title>openrouter - z-ai - z-ai/glm-5.3-flash:tee</title>
-    <updated>2026-12-03T18:57:40.973048+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.3-flash:tee&lt;br/&gt;Release Date: 2026-08-26&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:qwen:qwen/qwen4-35b-a3b</id>
+    <title>openrouter - qwen - qwen/qwen4-35b-a3b</title>
+    <updated>2026-12-04T18:35:51.058555+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen4-35b-a3b&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="z-ai" label="developer"/>
-    <category term="z-ai/glm-5.3-flash:tee" label="model_id"/>
-    <category term="2026-08-26" label="release_date"/>
+    <category term="qwen" label="developer"/>
+    <category term="qwen/qwen4-35b-a3b" label="model_id"/>
+    <category term="2026-12-04" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-08-26T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:~z-ai:~z-ai/glm-flash-latest:tee</id>
-    <title>openrouter - ~z-ai - ~z-ai/glm-flash-latest:tee</title>
-    <updated>2026-12-03T18:57:40.972951+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~z-ai/glm-flash-latest:tee&lt;br/&gt;Release Date: 2026-08-27&lt;br/&gt;Developer: ~z-ai&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="~z-ai" label="developer"/>
-    <category term="~z-ai/glm-flash-latest:tee" label="model_id"/>
-    <category term="2026-08-27" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-08-27T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:~deepseek:~deepseek/deepseek-flash-latest:tee</id>
-    <title>openrouter - ~deepseek - ~deepseek/deepseek-flash-latest:tee</title>
-    <updated>2026-12-03T18:57:40.972829+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~deepseek/deepseek-flash-latest:tee&lt;br/&gt;Release Date: 2026-09-14&lt;br/&gt;Developer: ~deepseek&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="~deepseek" label="developer"/>
-    <category term="~deepseek/deepseek-flash-latest:tee" label="model_id"/>
-    <category term="2026-09-14" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-09-14T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:deepseek:deepseek/deepseek-v4.1-flash-1017:tee</id>
-    <title>openrouter - deepseek - deepseek/deepseek-v4.1-flash-1017:tee</title>
-    <updated>2026-12-03T18:57:40.972727+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: deepseek/deepseek-v4.1-flash-1017:tee&lt;br/&gt;Release Date: 2026-10-17&lt;br/&gt;Developer: deepseek&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="deepseek" label="developer"/>
-    <category term="deepseek/deepseek-v4.1-flash-1017:tee" label="model_id"/>
-    <category term="2026-10-17" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-10-17T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:~recursive:~recursive/flint-latest:free</id>
-    <title>openrouter - ~recursive - ~recursive/flint-latest:free</title>
-    <updated>2026-12-03T18:57:40.972626+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~recursive/flint-latest:free&lt;br/&gt;Release Date: 2026-12-02&lt;br/&gt;Developer: ~recursive&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="~recursive" label="developer"/>
-    <category term="~recursive/flint-latest:free" label="model_id"/>
-    <category term="2026-12-02" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:recursive:recursive/flint-v1.1:free</id>
-    <title>openrouter - recursive - recursive/flint-v1.1:free</title>
-    <updated>2026-12-03T18:57:40.972516+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: recursive/flint-v1.1:free&lt;br/&gt;Release Date: 2026-12-02&lt;br/&gt;Developer: recursive&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="recursive" label="developer"/>
-    <category term="recursive/flint-v1.1:free" label="model_id"/>
-    <category term="2026-12-02" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-02T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:minimax:minimax/minimax-m4</id>
-    <title>openrouter - minimax - minimax/minimax-m4</title>
-    <updated>2026-12-03T18:57:40.972250+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: minimax/minimax-m4&lt;br/&gt;Release Date: 2026-12-03&lt;br/&gt;Developer: minimax&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="minimax" label="developer"/>
-    <category term="minimax/minimax-m4" label="model_id"/>
-    <category term="2026-12-03" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-03T00:00:00+00:00</published>
+    <published>2026-12-04T00:00:00+00:00</published>
   </entry>
 </feed>

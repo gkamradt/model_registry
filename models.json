@@ -8878,6 +8878,13 @@
   {
     "provider": "openrouter",
     "developer": "qwen",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "release_date": "2026-12-04",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
     "model_id": "qwen/qwen4-max",
     "release_date": "2026-11-16",
     "status": "active"
