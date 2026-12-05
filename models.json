@@ -9165,6 +9165,13 @@
   {
     "provider": "openrouter",
     "developer": "stealth",
+    "model_id": "stealth/tinsel-alpha",
+    "release_date": "2026-12-04",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "stealth",
     "model_id": "stealth/union-alpha",
     "release_date": "2026-09-16",
     "status": "active"

@@ -2,18 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-04T18:35:51.058503+00:00</updated>
+  <updated>2026-12-05T01:28:52.273137+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:qwen:qwen/qwen4-35b-a3b</id>
-    <title>openrouter - qwen - qwen/qwen4-35b-a3b</title>
-    <updated>2026-12-04T18:35:51.058555+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen4-35b-a3b&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:stealth:stealth/tinsel-alpha</id>
+    <title>openrouter - stealth - stealth/tinsel-alpha</title>
+    <updated>2026-12-05T01:28:52.273210+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: stealth/tinsel-alpha&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: stealth&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="qwen" label="developer"/>
-    <category term="qwen/qwen4-35b-a3b" label="model_id"/>
+    <category term="stealth" label="developer"/>
+    <category term="stealth/tinsel-alpha" label="model_id"/>
     <category term="2026-12-04" label="release_date"/>
     <category term="active" label="status"/>
     <published>2026-12-04T00:00:00+00:00</published>
