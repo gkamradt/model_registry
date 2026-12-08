@@ -247,6 +247,13 @@
   {
     "provider": "openrouter",
     "developer": "amazon",
+    "model_id": "amazon/ergo-1.0:tee",
+    "release_date": "2026-12-01",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "amazon",
     "model_id": "amazon/nova-2-lite-v1",
     "release_date": "2025-11-29",
     "status": "active"
@@ -1969,6 +1976,13 @@
   {
     "provider": "openrouter",
     "developer": "google",
+    "model_id": "google/gemini-3.1-flash-lite-image:batch",
+    "release_date": "2026-06-30",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "google",
     "model_id": "google/gemini-3.1-flash-lite-preview",
     "release_date": "2026-03-03",
     "status": "active"
@@ -2151,6 +2165,13 @@
   {
     "provider": "openrouter",
     "developer": "google",
+    "model_id": "google/gemini-nano-banana-2.1:batch",
+    "release_date": "2026-10-06",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "google",
     "model_id": "google/gemini-omni-1.1-flash",
     "release_date": "2026-11-04",
     "status": "active"
@@ -2306,6 +2327,13 @@
     "provider": "openrouter",
     "developer": "google",
     "model_id": "google/gemma-4-31b-it:free",
+    "release_date": "2026-04-02",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "google",
+    "model_id": "google/gemma-4-31b-it:tee",
     "release_date": "2026-04-02",
     "status": "active"
   },
@@ -3251,6 +3279,13 @@
     "provider": "gemini",
     "developer": "google",
     "model_id": "models/gemini-nano-banana-2.1",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
+    "model_id": "models/gemini-nano-banana-3",
     "release_date": "9999-12-31",
     "status": "active"
   },
@@ -8682,6 +8717,13 @@
   {
     "provider": "openrouter",
     "developer": "qwen",
+    "model_id": "qwen/qwen3.5-27b:tee",
+    "release_date": "2026-02-25",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
     "model_id": "qwen/qwen3.5-35b-a3b",
     "release_date": "2026-02-25",
     "status": "active"
@@ -8732,6 +8774,13 @@
     "provider": "openrouter",
     "developer": "qwen",
     "model_id": "qwen/qwen3.6-27b",
+    "release_date": "2026-04-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
+    "model_id": "qwen/qwen3.6-27b:tee",
     "release_date": "2026-04-27",
     "status": "active"
   },
@@ -8837,6 +8886,13 @@
     "provider": "openrouter",
     "developer": "qwen",
     "model_id": "qwen/qwen3.8-27b:free",
+    "release_date": "2026-08-14",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
+    "model_id": "qwen/qwen3.8-27b:tee",
     "release_date": "2026-08-14",
     "status": "active"
   },
