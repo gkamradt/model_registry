@@ -2,18 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-05T01:28:52.273137+00:00</updated>
+  <updated>2026-12-08T04:53:19.344649+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:stealth:stealth/tinsel-alpha</id>
-    <title>openrouter - stealth - stealth/tinsel-alpha</title>
-    <updated>2026-12-05T01:28:52.273210+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: stealth/tinsel-alpha&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: stealth&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:google:google/gemma-4-26b-a4b-it:tee</id>
+    <title>openrouter - google - google/gemma-4-26b-a4b-it:tee</title>
+    <updated>2026-12-08T04:53:19.345376+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: google/gemma-4-26b-a4b-it:tee&lt;br/&gt;Release Date: 2026-04-03&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="stealth" label="developer"/>
-    <category term="stealth/tinsel-alpha" label="model_id"/>
+    <category term="google" label="developer"/>
+    <category term="google/gemma-4-26b-a4b-it:tee" label="model_id"/>
+    <category term="2026-04-03" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-04-03T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.1:tee</id>
+    <title>openrouter - z-ai - z-ai/glm-5.1:tee</title>
+    <updated>2026-12-08T04:53:19.345276+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.1:tee&lt;br/&gt;Release Date: 2026-04-07&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="z-ai" label="developer"/>
+    <category term="z-ai/glm-5.1:tee" label="model_id"/>
+    <category term="2026-04-07" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-04-07T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.2:tee</id>
+    <title>openrouter - z-ai - z-ai/glm-5.2:tee</title>
+    <updated>2026-12-08T04:53:19.345175+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.2:tee&lt;br/&gt;Release Date: 2026-06-16&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="z-ai" label="developer"/>
+    <category term="z-ai/glm-5.2:tee" label="model_id"/>
+    <category term="2026-06-16" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-06-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:thinkingmachines:thinkingmachines/inkling-2-mini:tee</id>
+    <title>openrouter - thinkingmachines - thinkingmachines/inkling-2-mini:tee</title>
+    <updated>2026-12-08T04:53:19.345060+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: thinkingmachines/inkling-2-mini:tee&lt;br/&gt;Release Date: 2026-11-21&lt;br/&gt;Developer: thinkingmachines&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="thinkingmachines" label="developer"/>
+    <category term="thinkingmachines/inkling-2-mini:tee" label="model_id"/>
+    <category term="2026-11-21" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-11-21T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:qwen:qwen/qwen4-35b-a3b:tee</id>
+    <title>openrouter - qwen - qwen/qwen4-35b-a3b:tee</title>
+    <updated>2026-12-08T04:53:19.344722+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen4-35b-a3b:tee&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="qwen" label="developer"/>
+    <category term="qwen/qwen4-35b-a3b:tee" label="model_id"/>
     <category term="2026-12-04" label="release_date"/>
     <category term="active" label="status"/>
     <published>2026-12-04T00:00:00+00:00</published>

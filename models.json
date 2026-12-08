@@ -2284,6 +2284,13 @@
   {
     "provider": "openrouter",
     "developer": "google",
+    "model_id": "google/gemma-4-26b-a4b-it:tee",
+    "release_date": "2026-04-03",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "google",
     "model_id": "google/gemma-4-31b-it",
     "release_date": "2026-04-02",
     "status": "active"
@@ -8885,6 +8892,13 @@
   {
     "provider": "openrouter",
     "developer": "qwen",
+    "model_id": "qwen/qwen4-35b-a3b:tee",
+    "release_date": "2026-12-04",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
     "model_id": "qwen/qwen4-max",
     "release_date": "2026-11-16",
     "status": "active"
@@ -9369,6 +9383,13 @@
     "provider": "openrouter",
     "developer": "thinkingmachines",
     "model_id": "thinkingmachines/inkling-2-mini",
+    "release_date": "2026-11-21",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "thinkingmachines",
+    "model_id": "thinkingmachines/inkling-2-mini:tee",
     "release_date": "2026-11-21",
     "status": "active"
   },
@@ -9963,6 +9984,13 @@
   {
     "provider": "openrouter",
     "developer": "z-ai",
+    "model_id": "z-ai/glm-5.1:tee",
+    "release_date": "2026-04-07",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "z-ai",
     "model_id": "z-ai/glm-5.2",
     "release_date": "2026-06-16",
     "status": "active"
@@ -9978,6 +10006,13 @@
     "provider": "openrouter",
     "developer": "z-ai",
     "model_id": "z-ai/glm-5.2:free",
+    "release_date": "2026-06-16",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "z-ai",
+    "model_id": "z-ai/glm-5.2:tee",
     "release_date": "2026-06-16",
     "status": "active"
   },
