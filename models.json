@@ -2172,6 +2172,13 @@
   {
     "provider": "openrouter",
     "developer": "google",
+    "model_id": "google/gemini-nano-banana-3",
+    "release_date": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "google",
     "model_id": "google/gemini-omni-1.1-flash",
     "release_date": "2026-11-04",
     "status": "active"
@@ -4071,6 +4078,13 @@
     "developer": "meta",
     "model_id": "meta/muse-ember",
     "release_date": "2026-11-09",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "meta",
+    "model_id": "meta/muse-ember-1.1:free",
+    "release_date": "2026-12-08",
     "status": "active"
   },
   {
