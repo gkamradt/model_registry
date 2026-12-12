@@ -6337,6 +6337,13 @@
   {
     "provider": "openai",
     "developer": "openai",
+    "model_id": "gpt-6-luna-healthcare",
+    "release_date": "2026-11-19",
+    "status": "active"
+  },
+  {
+    "provider": "openai",
+    "developer": "openai",
     "model_id": "gpt-6-sol",
     "release_date": "2026-09-14",
     "status": "active"
@@ -6365,6 +6372,13 @@
   {
     "provider": "openai",
     "developer": "openai",
+    "model_id": "gpt-6.1-terra-healthcare",
+    "release_date": "2026-11-19",
+    "status": "active"
+  },
+  {
+    "provider": "openai",
+    "developer": "openai",
     "model_id": "gpt-6.2-astra",
     "release_date": "2026-10-31",
     "status": "active"
@@ -6388,6 +6402,20 @@
     "developer": "openai",
     "model_id": "gpt-6.2-sol-healthcare",
     "release_date": "2026-11-02",
+    "status": "active"
+  },
+  {
+    "provider": "openai",
+    "developer": "openai",
+    "model_id": "gpt-6.3-astra",
+    "release_date": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "provider": "openai",
+    "developer": "openai",
+    "model_id": "gpt-6.3-astra-healthcare",
+    "release_date": "2026-12-05",
     "status": "active"
   },
   {
@@ -7578,6 +7606,20 @@
     "developer": "openai",
     "model_id": "openai/gpt-6.2-sol:batch",
     "release_date": "2026-11-17",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "openai",
+    "model_id": "openai/gpt-6.3-astra",
+    "release_date": "2026-12-11",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "openai",
+    "model_id": "openai/gpt-6.3-astra:batch",
+    "release_date": "2026-12-11",
     "status": "active"
   },
   {
