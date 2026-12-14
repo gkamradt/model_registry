@@ -2,80 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-12T04:00:07.902170+00:00</updated>
+  <updated>2026-12-14T12:45:58.939353+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openai:openai:gpt-6.1-terra-healthcare</id>
-    <title>openai - openai - gpt-6.1-terra-healthcare</title>
-    <updated>2026-12-12T04:00:07.902697+00:00</updated>
-    <content type="html">Provider: openai&lt;br/&gt;Model ID: gpt-6.1-terra-healthcare&lt;br/&gt;Release Date: 2026-11-19&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
-    <category term="openai" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="gpt-6.1-terra-healthcare" label="model_id"/>
-    <category term="2026-11-19" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-11-19T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openai:openai:gpt-6-luna-healthcare</id>
-    <title>openai - openai - gpt-6-luna-healthcare</title>
-    <updated>2026-12-12T04:00:07.902643+00:00</updated>
-    <content type="html">Provider: openai&lt;br/&gt;Model ID: gpt-6-luna-healthcare&lt;br/&gt;Release Date: 2026-11-19&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
-    <category term="openai" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="gpt-6-luna-healthcare" label="model_id"/>
-    <category term="2026-11-19" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-11-19T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openai:openai:gpt-6.3-astra-healthcare</id>
-    <title>openai - openai - gpt-6.3-astra-healthcare</title>
-    <updated>2026-12-12T04:00:07.902580+00:00</updated>
-    <content type="html">Provider: openai&lt;br/&gt;Model ID: gpt-6.3-astra-healthcare&lt;br/&gt;Release Date: 2026-12-05&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
-    <category term="openai" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="gpt-6.3-astra-healthcare" label="model_id"/>
-    <category term="2026-12-05" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-05T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openai:openai:gpt-6.3-astra</id>
-    <title>openai - openai - gpt-6.3-astra</title>
-    <updated>2026-12-12T04:00:07.902520+00:00</updated>
-    <content type="html">Provider: openai&lt;br/&gt;Model ID: gpt-6.3-astra&lt;br/&gt;Release Date: 2026-12-06&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
-    <category term="openai" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="gpt-6.3-astra" label="model_id"/>
-    <category term="2026-12-06" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-06T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:openai:openai/gpt-6.3-astra:batch</id>
-    <title>openrouter - openai - openai/gpt-6.3-astra:batch</title>
-    <updated>2026-12-12T04:00:07.902453+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: openai/gpt-6.3-astra:batch&lt;br/&gt;Release Date: 2026-12-11&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.3:free</id>
+    <title>openrouter - z-ai - z-ai/glm-5.3:free</title>
+    <updated>2026-12-14T12:45:58.939698+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.3:free&lt;br/&gt;Release Date: 2026-08-18&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="openai/gpt-6.3-astra:batch" label="model_id"/>
-    <category term="2026-12-11" label="release_date"/>
+    <category term="z-ai" label="developer"/>
+    <category term="z-ai/glm-5.3:free" label="model_id"/>
+    <category term="2026-08-18" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-11T00:00:00+00:00</published>
+    <published>2026-08-18T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:openai:openai/gpt-6.3-astra</id>
-    <title>openrouter - openai - openai/gpt-6.3-astra</title>
-    <updated>2026-12-12T04:00:07.902222+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: openai/gpt-6.3-astra&lt;br/&gt;Release Date: 2026-12-11&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:~z-ai:~z-ai/glm-latest:free</id>
+    <title>openrouter - ~z-ai - ~z-ai/glm-latest:free</title>
+    <updated>2026-12-14T12:45:58.939631+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~z-ai/glm-latest:free&lt;br/&gt;Release Date: 2026-08-19&lt;br/&gt;Developer: ~z-ai&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="openai" label="developer"/>
-    <category term="openai/gpt-6.3-astra" label="model_id"/>
-    <category term="2026-12-11" label="release_date"/>
+    <category term="~z-ai" label="developer"/>
+    <category term="~z-ai/glm-latest:free" label="model_id"/>
+    <category term="2026-08-19" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-11T00:00:00+00:00</published>
+    <published>2026-08-19T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:deepseek:deepseek/deepseek-v4.1-flash-1214</id>
+    <title>openrouter - deepseek - deepseek/deepseek-v4.1-flash-1214</title>
+    <updated>2026-12-14T12:45:58.939404+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: deepseek/deepseek-v4.1-flash-1214&lt;br/&gt;Release Date: 2026-12-14&lt;br/&gt;Developer: deepseek&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="deepseek" label="developer"/>
+    <category term="deepseek/deepseek-v4.1-flash-1214" label="model_id"/>
+    <category term="2026-12-14" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-12-14T00:00:00+00:00</published>
   </entry>
 </feed>
