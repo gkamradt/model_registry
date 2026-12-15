@@ -1696,6 +1696,13 @@
   {
     "provider": "openrouter",
     "developer": "deepseek",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "release_date": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "deepseek",
     "model_id": "deepseek/deepseek-v4.1-flash:batch",
     "release_date": "2026-09-10",
     "status": "active"

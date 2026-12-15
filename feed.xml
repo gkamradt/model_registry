@@ -2,42 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-14T12:45:58.939353+00:00</updated>
+  <updated>2026-12-15T10:28:16.027768+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.3:free</id>
-    <title>openrouter - z-ai - z-ai/glm-5.3:free</title>
-    <updated>2026-12-14T12:45:58.939698+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.3:free&lt;br/&gt;Release Date: 2026-08-18&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="z-ai" label="developer"/>
-    <category term="z-ai/glm-5.3:free" label="model_id"/>
-    <category term="2026-08-18" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-08-18T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:~z-ai:~z-ai/glm-latest:free</id>
-    <title>openrouter - ~z-ai - ~z-ai/glm-latest:free</title>
-    <updated>2026-12-14T12:45:58.939631+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~z-ai/glm-latest:free&lt;br/&gt;Release Date: 2026-08-19&lt;br/&gt;Developer: ~z-ai&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="~z-ai" label="developer"/>
-    <category term="~z-ai/glm-latest:free" label="model_id"/>
-    <category term="2026-08-19" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-08-19T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:deepseek:deepseek/deepseek-v4.1-flash-1214</id>
-    <title>openrouter - deepseek - deepseek/deepseek-v4.1-flash-1214</title>
-    <updated>2026-12-14T12:45:58.939404+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: deepseek/deepseek-v4.1-flash-1214&lt;br/&gt;Release Date: 2026-12-14&lt;br/&gt;Developer: deepseek&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:deepseek:deepseek/deepseek-v4.1-flash-1214:batch</id>
+    <title>openrouter - deepseek - deepseek/deepseek-v4.1-flash-1214:batch</title>
+    <updated>2026-12-15T10:28:16.027812+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: deepseek/deepseek-v4.1-flash-1214:batch&lt;br/&gt;Release Date: 2026-12-14&lt;br/&gt;Developer: deepseek&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
     <category term="deepseek" label="developer"/>
-    <category term="deepseek/deepseek-v4.1-flash-1214" label="model_id"/>
+    <category term="deepseek/deepseek-v4.1-flash-1214:batch" label="model_id"/>
     <category term="2026-12-14" label="release_date"/>
     <category term="active" label="status"/>
     <published>2026-12-14T00:00:00+00:00</published>
