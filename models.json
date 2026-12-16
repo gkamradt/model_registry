@@ -4139,6 +4139,13 @@
   {
     "provider": "openrouter",
     "developer": "meta",
+    "model_id": "meta/muse-ember-1.1",
+    "release_date": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "meta",
     "model_id": "meta/muse-ember-1.1:free",
     "release_date": "2026-12-08",
     "status": "active"
