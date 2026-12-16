@@ -2373,6 +2373,13 @@
     "status": "active"
   },
   {
+    "provider": "openrouter",
+    "developer": "google",
+    "model_id": "google/lyria-4",
+    "release_date": "2026-12-15",
+    "status": "active"
+  },
+  {
     "provider": "gemini",
     "developer": "google",
     "model_id": "models/ajax",
@@ -3229,6 +3236,13 @@
   {
     "provider": "gemini",
     "developer": "google",
+    "model_id": "models/gemini-decision-2",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
     "model_id": "models/gemini-embedding-001",
     "release_date": "9999-12-31",
     "status": "active"
@@ -3538,6 +3552,13 @@
     "provider": "gemini",
     "developer": "google",
     "model_id": "models/lyria-3.5",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
+    "model_id": "models/lyria-4",
     "release_date": "9999-12-31",
     "status": "active"
   },
@@ -3931,6 +3952,13 @@
     "developer": "inflection",
     "model_id": "inflection/inflection-3-productivity",
     "release_date": "2024-10-11",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "juice",
+    "model_id": "juice/juice-1",
+    "release_date": "2026-12-15",
     "status": "active"
   },
   {
@@ -8990,6 +9018,13 @@
   {
     "provider": "openrouter",
     "developer": "qwen",
+    "model_id": "qwen/qwen3.8-flash-next",
+    "release_date": "2026-12-15",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
     "model_id": "qwen/qwen3.8-max",
     "release_date": "2026-08-03",
     "status": "active"
@@ -9244,6 +9279,13 @@
     "developer": "scaledown",
     "model_id": "scaledown/summarize",
     "release_date": "2026-10-13",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "scaledown",
+    "model_id": "scaledown/toolcall-fast:free",
+    "release_date": "2026-12-15",
     "status": "active"
   },
   {
