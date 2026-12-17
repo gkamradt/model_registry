@@ -4783,6 +4783,20 @@
   {
     "provider": "openrouter",
     "developer": "mistralai",
+    "model_id": "mistralai/mistral-5-flash",
+    "release_date": "2026-12-17",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "mistralai",
+    "model_id": "mistralai/mistral-5-nano",
+    "release_date": "2026-12-17",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "mistralai",
     "model_id": "mistralai/mistral-7b-instruct",
     "release_date": "2024-05-27",
     "status": "active"

@@ -2,32 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-16T22:50:53.376240+00:00</updated>
+  <updated>2026-12-17T20:15:27.059313+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:gemini:google:models/gemini-live-duplex-1</id>
-    <title>gemini - google - models/gemini-live-duplex-1</title>
-    <updated>2026-12-16T22:50:53.376524+00:00</updated>
-    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-live-duplex-1&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
-    <category term="gemini" label="provider"/>
-    <category term="google" label="developer"/>
-    <category term="models/gemini-live-duplex-1" label="model_id"/>
-    <category term="9999-12-31" label="release_date"/>
+    <id>urn:model-registry:openrouter:mistralai:mistralai/mistral-5-nano</id>
+    <title>openrouter - mistralai - mistralai/mistral-5-nano</title>
+    <updated>2026-12-17T20:15:27.059636+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: mistralai/mistral-5-nano&lt;br/&gt;Release Date: 2026-12-17&lt;br/&gt;Developer: mistralai&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="mistralai" label="developer"/>
+    <category term="mistralai/mistral-5-nano" label="model_id"/>
+    <category term="2026-12-17" label="release_date"/>
     <category term="active" label="status"/>
-    <published>9999-12-31T00:00:00+00:00</published>
+    <published>2026-12-17T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:gemini:google:models/gemini-live-1</id>
-    <title>gemini - google - models/gemini-live-1</title>
-    <updated>2026-12-16T22:50:53.376286+00:00</updated>
-    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-live-1&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
-    <category term="gemini" label="provider"/>
-    <category term="google" label="developer"/>
-    <category term="models/gemini-live-1" label="model_id"/>
-    <category term="9999-12-31" label="release_date"/>
+    <id>urn:model-registry:openrouter:mistralai:mistralai/mistral-5-flash</id>
+    <title>openrouter - mistralai - mistralai/mistral-5-flash</title>
+    <updated>2026-12-17T20:15:27.059369+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: mistralai/mistral-5-flash&lt;br/&gt;Release Date: 2026-12-17&lt;br/&gt;Developer: mistralai&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="mistralai" label="developer"/>
+    <category term="mistralai/mistral-5-flash" label="model_id"/>
+    <category term="2026-12-17" label="release_date"/>
     <category term="active" label="status"/>
-    <published>9999-12-31T00:00:00+00:00</published>
+    <published>2026-12-17T00:00:00+00:00</published>
   </entry>
 </feed>
