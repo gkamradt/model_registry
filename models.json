@@ -3208,6 +3208,13 @@
   {
     "provider": "gemini",
     "developer": "google",
+    "model_id": "models/gemini-4-helium",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
     "model_id": "models/gemini-4-hydrogen",
     "release_date": "9999-12-31",
     "status": "active"
@@ -3307,6 +3314,13 @@
     "provider": "gemini",
     "developer": "google",
     "model_id": "models/gemini-flash-lite-latest",
+    "release_date": "9999-12-31",
+    "status": "active"
+  },
+  {
+    "provider": "gemini",
+    "developer": "google",
+    "model_id": "models/gemini-helium",
     "release_date": "9999-12-31",
     "status": "active"
   },
@@ -6633,6 +6647,13 @@
     "developer": "openai",
     "model_id": "gpt-live-1.1",
     "release_date": "2026-11-18",
+    "status": "active"
+  },
+  {
+    "provider": "openai",
+    "developer": "openai",
+    "model_id": "gpt-live-1.2",
+    "release_date": "2026-12-15",
     "status": "active"
   },
   {

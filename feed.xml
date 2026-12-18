@@ -2,20 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-18T03:34:38.854837+00:00</updated>
+  <updated>2026-12-18T16:25:16.755291+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:deepseek:deepseek/deepseek-v4.1-flash-1214:tee</id>
-    <title>openrouter - deepseek - deepseek/deepseek-v4.1-flash-1214:tee</title>
-    <updated>2026-12-18T03:34:38.854907+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: deepseek/deepseek-v4.1-flash-1214:tee&lt;br/&gt;Release Date: 2026-12-14&lt;br/&gt;Developer: deepseek&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="deepseek" label="developer"/>
-    <category term="deepseek/deepseek-v4.1-flash-1214:tee" label="model_id"/>
-    <category term="2026-12-14" label="release_date"/>
+    <id>urn:model-registry:openai:openai:gpt-live-1.2</id>
+    <title>openai - openai - gpt-live-1.2</title>
+    <updated>2026-12-18T16:25:16.755665+00:00</updated>
+    <content type="html">Provider: openai&lt;br/&gt;Model ID: gpt-live-1.2&lt;br/&gt;Release Date: 2026-12-15&lt;br/&gt;Developer: openai&lt;br/&gt;Status: active</content>
+    <category term="openai" label="provider"/>
+    <category term="openai" label="developer"/>
+    <category term="gpt-live-1.2" label="model_id"/>
+    <category term="2026-12-15" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-14T00:00:00+00:00</published>
+    <published>2026-12-15T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:gemini:google:models/gemini-helium</id>
+    <title>gemini - google - models/gemini-helium</title>
+    <updated>2026-12-18T16:25:16.755575+00:00</updated>
+    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-helium&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
+    <category term="gemini" label="provider"/>
+    <category term="google" label="developer"/>
+    <category term="models/gemini-helium" label="model_id"/>
+    <category term="9999-12-31" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>9999-12-31T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:gemini:google:models/gemini-4-helium</id>
+    <title>gemini - google - models/gemini-4-helium</title>
+    <updated>2026-12-18T16:25:16.755340+00:00</updated>
+    <content type="html">Provider: gemini&lt;br/&gt;Model ID: models/gemini-4-helium&lt;br/&gt;Release Date: 9999-12-31&lt;br/&gt;Developer: google&lt;br/&gt;Status: active</content>
+    <category term="gemini" label="provider"/>
+    <category term="google" label="developer"/>
+    <category term="models/gemini-4-helium" label="model_id"/>
+    <category term="9999-12-31" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>9999-12-31T00:00:00+00:00</published>
   </entry>
 </feed>
