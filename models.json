@@ -5217,6 +5217,13 @@
   {
     "provider": "openrouter",
     "developer": "moonshotai",
+    "model_id": "moonshotai/kimi-k3:tee",
+    "release_date": "2026-07-16",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "moonshotai",
     "model_id": "moonshotai/kimi-linear-48b-a3b-instruct",
     "release_date": "2025-11-08",
     "status": "active"
@@ -10461,6 +10468,13 @@
     "provider": "openrouter",
     "developer": "~moonshotai",
     "model_id": "~moonshotai/kimi-latest",
+    "release_date": "2026-04-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~moonshotai",
+    "model_id": "~moonshotai/kimi-latest:tee",
     "release_date": "2026-04-27",
     "status": "active"
   },
