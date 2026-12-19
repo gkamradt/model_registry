@@ -2,32 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-19T00:01:31.476000+00:00</updated>
+  <updated>2026-12-19T05:32:17.350198+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:~moonshotai:~moonshotai/kimi-latest:tee</id>
-    <title>openrouter - ~moonshotai - ~moonshotai/kimi-latest:tee</title>
-    <updated>2026-12-19T00:01:31.476185+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~moonshotai/kimi-latest:tee&lt;br/&gt;Release Date: 2026-04-27&lt;br/&gt;Developer: ~moonshotai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:amazon:amazon/ergo-1.0:batch</id>
+    <title>openrouter - amazon - amazon/ergo-1.0:batch</title>
+    <updated>2026-12-19T05:32:17.350581+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: amazon/ergo-1.0:batch&lt;br/&gt;Release Date: 2026-12-01&lt;br/&gt;Developer: amazon&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="~moonshotai" label="developer"/>
-    <category term="~moonshotai/kimi-latest:tee" label="model_id"/>
-    <category term="2026-04-27" label="release_date"/>
+    <category term="amazon" label="developer"/>
+    <category term="amazon/ergo-1.0:batch" label="model_id"/>
+    <category term="2026-12-01" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-04-27T00:00:00+00:00</published>
+    <published>2026-12-01T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:moonshotai:moonshotai/kimi-k3:tee</id>
-    <title>openrouter - moonshotai - moonshotai/kimi-k3:tee</title>
-    <updated>2026-12-19T00:01:31.476031+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: moonshotai/kimi-k3:tee&lt;br/&gt;Release Date: 2026-07-16&lt;br/&gt;Developer: moonshotai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:prime-intellect:prime-intellect/intellect-4:free</id>
+    <title>openrouter - prime-intellect - prime-intellect/intellect-4:free</title>
+    <updated>2026-12-19T05:32:17.350475+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: prime-intellect/intellect-4:free&lt;br/&gt;Release Date: 2026-12-19&lt;br/&gt;Developer: prime-intellect&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="moonshotai" label="developer"/>
-    <category term="moonshotai/kimi-k3:tee" label="model_id"/>
-    <category term="2026-07-16" label="release_date"/>
+    <category term="prime-intellect" label="developer"/>
+    <category term="prime-intellect/intellect-4:free" label="model_id"/>
+    <category term="2026-12-19" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-07-16T00:00:00+00:00</published>
+    <published>2026-12-19T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:prime-intellect:prime-intellect/intellect-4</id>
+    <title>openrouter - prime-intellect - prime-intellect/intellect-4</title>
+    <updated>2026-12-19T05:32:17.350243+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: prime-intellect/intellect-4&lt;br/&gt;Release Date: 2026-12-19&lt;br/&gt;Developer: prime-intellect&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="prime-intellect" label="developer"/>
+    <category term="prime-intellect/intellect-4" label="model_id"/>
+    <category term="2026-12-19" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-12-19T00:00:00+00:00</published>
   </entry>
 </feed>

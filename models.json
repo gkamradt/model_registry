@@ -247,6 +247,13 @@
   {
     "provider": "openrouter",
     "developer": "amazon",
+    "model_id": "amazon/ergo-1.0:batch",
+    "release_date": "2026-12-01",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "amazon",
     "model_id": "amazon/ergo-1.0:tee",
     "release_date": "2026-12-01",
     "status": "active"
@@ -8453,6 +8460,20 @@
     "developer": "prime-intellect",
     "model_id": "prime-intellect/intellect-3",
     "release_date": "2025-11-27",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "prime-intellect",
+    "model_id": "prime-intellect/intellect-4",
+    "release_date": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "prime-intellect",
+    "model_id": "prime-intellect/intellect-4:free",
+    "release_date": "2026-12-19",
     "status": "active"
   },
   {
