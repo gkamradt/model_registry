@@ -2,32 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-19T11:20:23.063400+00:00</updated>
+  <updated>2026-12-21T06:43:18.197670+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:qwen:qwen/qwen4-35b-a3b:batch</id>
-    <title>openrouter - qwen - qwen/qwen4-35b-a3b:batch</title>
-    <updated>2026-12-19T11:20:23.063689+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen4-35b-a3b:batch&lt;br/&gt;Release Date: 2026-12-04&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:thinkingmachines:thinkingmachines/inkling-2-small:tee</id>
+    <title>openrouter - thinkingmachines - thinkingmachines/inkling-2-small:tee</title>
+    <updated>2026-12-21T06:43:18.197732+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: thinkingmachines/inkling-2-small:tee&lt;br/&gt;Release Date: 2026-11-09&lt;br/&gt;Developer: thinkingmachines&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="qwen" label="developer"/>
-    <category term="qwen/qwen4-35b-a3b:batch" label="model_id"/>
-    <category term="2026-12-04" label="release_date"/>
+    <category term="thinkingmachines" label="developer"/>
+    <category term="thinkingmachines/inkling-2-small:tee" label="model_id"/>
+    <category term="2026-11-09" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-04T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:meta:meta/muse-glimmer-1.5</id>
-    <title>openrouter - meta - meta/muse-glimmer-1.5</title>
-    <updated>2026-12-19T11:20:23.063476+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: meta/muse-glimmer-1.5&lt;br/&gt;Release Date: 2026-12-18&lt;br/&gt;Developer: meta&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="meta" label="developer"/>
-    <category term="meta/muse-glimmer-1.5" label="model_id"/>
-    <category term="2026-12-18" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-18T00:00:00+00:00</published>
+    <published>2026-11-09T00:00:00+00:00</published>
   </entry>
 </feed>
