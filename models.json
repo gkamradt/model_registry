@@ -5224,6 +5224,13 @@
   {
     "provider": "openrouter",
     "developer": "moonshotai",
+    "model_id": "moonshotai/kimi-k3.1-pro:tee",
+    "release_date": "2026-10-23",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "moonshotai",
     "model_id": "moonshotai/kimi-k3:batch",
     "release_date": "2026-07-16",
     "status": "active"
@@ -10397,6 +10404,13 @@
   {
     "provider": "openrouter",
     "developer": "z-ai",
+    "model_id": "z-ai/glm-5.3:tee",
+    "release_date": "2026-08-18",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "z-ai",
     "model_id": "z-ai/glm-5.4",
     "release_date": "2026-12-02",
     "status": "active"
@@ -10529,6 +10543,13 @@
   },
   {
     "provider": "openrouter",
+    "developer": "~moonshotai",
+    "model_id": "~moonshotai/kimi-pro-latest:tee",
+    "release_date": "2026-11-30",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
     "developer": "~openai",
     "model_id": "~openai/gpt-astra-latest",
     "release_date": "2026-09-11",
@@ -10615,6 +10636,13 @@
     "provider": "openrouter",
     "developer": "~z-ai",
     "model_id": "~z-ai/glm-latest:free",
+    "release_date": "2026-08-19",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "~z-ai",
+    "model_id": "~z-ai/glm-latest:tee",
     "release_date": "2026-08-19",
     "status": "active"
   }
