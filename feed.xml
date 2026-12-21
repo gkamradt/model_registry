@@ -2,56 +2,68 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-21T16:29:49.374290+00:00</updated>
+  <updated>2026-12-21T23:12:00.891543+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:z-ai:z-ai/glm-5.3:tee</id>
-    <title>openrouter - z-ai - z-ai/glm-5.3:tee</title>
-    <updated>2026-12-21T16:29:49.374708+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: z-ai/glm-5.3:tee&lt;br/&gt;Release Date: 2026-08-18&lt;br/&gt;Developer: z-ai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:subquadratic:subquadratic/subq-savant-1.5</id>
+    <title>openrouter - subquadratic - subquadratic/subq-savant-1.5</title>
+    <updated>2026-12-21T23:12:00.892076+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: subquadratic/subq-savant-1.5&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: subquadratic&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="z-ai" label="developer"/>
-    <category term="z-ai/glm-5.3:tee" label="model_id"/>
-    <category term="2026-08-18" label="release_date"/>
+    <category term="subquadratic" label="developer"/>
+    <category term="subquadratic/subq-savant-1.5" label="model_id"/>
+    <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-08-18T00:00:00+00:00</published>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:~z-ai:~z-ai/glm-latest:tee</id>
-    <title>openrouter - ~z-ai - ~z-ai/glm-latest:tee</title>
-    <updated>2026-12-21T16:29:49.374652+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~z-ai/glm-latest:tee&lt;br/&gt;Release Date: 2026-08-19&lt;br/&gt;Developer: ~z-ai&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="~z-ai" label="developer"/>
-    <category term="~z-ai/glm-latest:tee" label="model_id"/>
-    <category term="2026-08-19" label="release_date"/>
+    <id>urn:model-registry:anthropic:anthropic:claude-sonnet-5-6</id>
+    <title>anthropic - anthropic - claude-sonnet-5-6</title>
+    <updated>2026-12-21T23:12:00.892007+00:00</updated>
+    <content type="html">Provider: anthropic&lt;br/&gt;Model ID: claude-sonnet-5-6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
+    <category term="anthropic" label="provider"/>
+    <category term="anthropic" label="developer"/>
+    <category term="claude-sonnet-5-6" label="model_id"/>
+    <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-08-19T00:00:00+00:00</published>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:moonshotai:moonshotai/kimi-k3.1-pro:tee</id>
-    <title>openrouter - moonshotai - moonshotai/kimi-k3.1-pro:tee</title>
-    <updated>2026-12-21T16:29:49.374586+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: moonshotai/kimi-k3.1-pro:tee&lt;br/&gt;Release Date: 2026-10-23&lt;br/&gt;Developer: moonshotai&lt;br/&gt;Status: active</content>
-    <category term="openrouter" label="provider"/>
-    <category term="moonshotai" label="developer"/>
-    <category term="moonshotai/kimi-k3.1-pro:tee" label="model_id"/>
-    <category term="2026-10-23" label="release_date"/>
+    <id>urn:model-registry:anthropic:anthropic:claude-opus-5-6</id>
+    <title>anthropic - anthropic - claude-opus-5-6</title>
+    <updated>2026-12-21T23:12:00.891940+00:00</updated>
+    <content type="html">Provider: anthropic&lt;br/&gt;Model ID: claude-opus-5-6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
+    <category term="anthropic" label="provider"/>
+    <category term="anthropic" label="developer"/>
+    <category term="claude-opus-5-6" label="model_id"/>
+    <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-10-23T00:00:00+00:00</published>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:~moonshotai:~moonshotai/kimi-pro-latest:tee</id>
-    <title>openrouter - ~moonshotai - ~moonshotai/kimi-pro-latest:tee</title>
-    <updated>2026-12-21T16:29:49.374344+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: ~moonshotai/kimi-pro-latest:tee&lt;br/&gt;Release Date: 2026-11-30&lt;br/&gt;Developer: ~moonshotai&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-sonnet-5.6</id>
+    <title>openrouter - anthropic - anthropic/claude-sonnet-5.6</title>
+    <updated>2026-12-21T23:12:00.891861+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-sonnet-5.6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="~moonshotai" label="developer"/>
-    <category term="~moonshotai/kimi-pro-latest:tee" label="model_id"/>
-    <category term="2026-11-30" label="release_date"/>
+    <category term="anthropic" label="developer"/>
+    <category term="anthropic/claude-sonnet-5.6" label="model_id"/>
+    <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-11-30T00:00:00+00:00</published>
+    <published>2026-12-21T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-opus-5.6</id>
+    <title>openrouter - anthropic - anthropic/claude-opus-5.6</title>
+    <updated>2026-12-21T23:12:00.891607+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-opus-5.6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="anthropic" label="developer"/>
+    <category term="anthropic/claude-opus-5.6" label="model_id"/>
+    <category term="2026-12-21" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-12-21T00:00:00+00:00</published>
   </entry>
 </feed>
