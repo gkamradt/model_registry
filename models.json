@@ -688,6 +688,13 @@
   {
     "provider": "openrouter",
     "developer": "anthropic",
+    "model_id": "anthropic/claude-opus-5.6:batch",
+    "release_date": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "anthropic",
     "model_id": "anthropic/claude-opus-5:batch",
     "release_date": "2026-07-24",
     "status": "active"
@@ -752,6 +759,13 @@
     "provider": "openrouter",
     "developer": "anthropic",
     "model_id": "anthropic/claude-sonnet-5.6",
+    "release_date": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "anthropic",
+    "model_id": "anthropic/claude-sonnet-5.6:batch",
     "release_date": "2026-12-21",
     "status": "active"
   },
@@ -9440,6 +9454,13 @@
     "developer": "scaledown",
     "model_id": "scaledown/summarize",
     "release_date": "2026-10-13",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "scaledown",
+    "model_id": "scaledown/toolcall-fast",
+    "release_date": "2026-12-15",
     "status": "active"
   },
   {

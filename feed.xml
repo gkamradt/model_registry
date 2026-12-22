@@ -2,66 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-21T23:12:00.891543+00:00</updated>
+  <updated>2026-12-22T23:38:11.499214+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:subquadratic:subquadratic/subq-savant-1.5</id>
-    <title>openrouter - subquadratic - subquadratic/subq-savant-1.5</title>
-    <updated>2026-12-21T23:12:00.892076+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: subquadratic/subq-savant-1.5&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: subquadratic&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:scaledown:scaledown/toolcall-fast</id>
+    <title>openrouter - scaledown - scaledown/toolcall-fast</title>
+    <updated>2026-12-22T23:38:11.499550+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: scaledown/toolcall-fast&lt;br/&gt;Release Date: 2026-12-15&lt;br/&gt;Developer: scaledown&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="subquadratic" label="developer"/>
-    <category term="subquadratic/subq-savant-1.5" label="model_id"/>
-    <category term="2026-12-21" label="release_date"/>
+    <category term="scaledown" label="developer"/>
+    <category term="scaledown/toolcall-fast" label="model_id"/>
+    <category term="2026-12-15" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-21T00:00:00+00:00</published>
+    <published>2026-12-15T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:anthropic:anthropic:claude-sonnet-5-6</id>
-    <title>anthropic - anthropic - claude-sonnet-5-6</title>
-    <updated>2026-12-21T23:12:00.892007+00:00</updated>
-    <content type="html">Provider: anthropic&lt;br/&gt;Model ID: claude-sonnet-5-6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
-    <category term="anthropic" label="provider"/>
-    <category term="anthropic" label="developer"/>
-    <category term="claude-sonnet-5-6" label="model_id"/>
-    <category term="2026-12-21" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:anthropic:anthropic:claude-opus-5-6</id>
-    <title>anthropic - anthropic - claude-opus-5-6</title>
-    <updated>2026-12-21T23:12:00.891940+00:00</updated>
-    <content type="html">Provider: anthropic&lt;br/&gt;Model ID: claude-opus-5-6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
-    <category term="anthropic" label="provider"/>
-    <category term="anthropic" label="developer"/>
-    <category term="claude-opus-5-6" label="model_id"/>
-    <category term="2026-12-21" label="release_date"/>
-    <category term="active" label="status"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-sonnet-5.6</id>
-    <title>openrouter - anthropic - anthropic/claude-sonnet-5.6</title>
-    <updated>2026-12-21T23:12:00.891861+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-sonnet-5.6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-sonnet-5.6:batch</id>
+    <title>openrouter - anthropic - anthropic/claude-sonnet-5.6:batch</title>
+    <updated>2026-12-22T23:38:11.499482+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-sonnet-5.6:batch&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
     <category term="anthropic" label="developer"/>
-    <category term="anthropic/claude-sonnet-5.6" label="model_id"/>
+    <category term="anthropic/claude-sonnet-5.6:batch" label="model_id"/>
     <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
     <published>2026-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-opus-5.6</id>
-    <title>openrouter - anthropic - anthropic/claude-opus-5.6</title>
-    <updated>2026-12-21T23:12:00.891607+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-opus-5.6&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:anthropic:anthropic/claude-opus-5.6:batch</id>
+    <title>openrouter - anthropic - anthropic/claude-opus-5.6:batch</title>
+    <updated>2026-12-22T23:38:11.499259+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: anthropic/claude-opus-5.6:batch&lt;br/&gt;Release Date: 2026-12-21&lt;br/&gt;Developer: anthropic&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
     <category term="anthropic" label="developer"/>
-    <category term="anthropic/claude-opus-5.6" label="model_id"/>
+    <category term="anthropic/claude-opus-5.6:batch" label="model_id"/>
     <category term="2026-12-21" label="release_date"/>
     <category term="active" label="status"/>
     <published>2026-12-21T00:00:00+00:00</published>
