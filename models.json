@@ -5028,6 +5028,13 @@
   {
     "provider": "openrouter",
     "developer": "mistralai",
+    "model_id": "mistralai/mistral-nemo:tee",
+    "release_date": "2024-07-19",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "mistralai",
     "model_id": "mistralai/mistral-saba",
     "release_date": "2025-02-17",
     "status": "active"
@@ -8977,6 +8984,13 @@
     "provider": "openrouter",
     "developer": "qwen",
     "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "release_date": "2025-10-06",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
     "release_date": "2025-10-06",
     "status": "active"
   },
