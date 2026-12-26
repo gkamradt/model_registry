@@ -9717,6 +9717,13 @@
   },
   {
     "provider": "openrouter",
+    "developer": "tencent",
+    "model_id": "tencent/hy4.1-flash:tee",
+    "release_date": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
     "developer": "thedrummer",
     "model_id": "thedrummer/anubis-70b-v1.1",
     "release_date": "2025-06-29",
