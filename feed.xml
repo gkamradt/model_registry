@@ -2,20 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://github.com/gkamradt/model_registry/feed.xml</id>
   <title>Model Registry Updates</title>
-  <updated>2026-12-26T10:26:27.765849+00:00</updated>
+  <updated>2026-12-26T16:33:17.604505+00:00</updated>
   <link href="https://github.com/gkamradt/model_registry" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Updates to the public LLM model registry</subtitle>
   <entry>
-    <id>urn:model-registry:openrouter:tencent:tencent/hy4.1-flash:tee</id>
-    <title>openrouter - tencent - tencent/hy4.1-flash:tee</title>
-    <updated>2026-12-26T10:26:27.765884+00:00</updated>
-    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: tencent/hy4.1-flash:tee&lt;br/&gt;Release Date: 2026-12-24&lt;br/&gt;Developer: tencent&lt;br/&gt;Status: active</content>
+    <id>urn:model-registry:openrouter:qwen:qwen/qwen3-30b-a3b-instruct-2507:tee</id>
+    <title>openrouter - qwen - qwen/qwen3-30b-a3b-instruct-2507:tee</title>
+    <updated>2026-12-26T16:33:17.604824+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen3-30b-a3b-instruct-2507:tee&lt;br/&gt;Release Date: 2025-07-29&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
     <category term="openrouter" label="provider"/>
-    <category term="tencent" label="developer"/>
-    <category term="tencent/hy4.1-flash:tee" label="model_id"/>
-    <category term="2026-12-24" label="release_date"/>
+    <category term="qwen" label="developer"/>
+    <category term="qwen/qwen3-30b-a3b-instruct-2507:tee" label="model_id"/>
+    <category term="2025-07-29" label="release_date"/>
     <category term="active" label="status"/>
-    <published>2026-12-24T00:00:00+00:00</published>
+    <published>2025-07-29T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:model-registry:openrouter:qwen:qwen/qwen3-coder-next:tee</id>
+    <title>openrouter - qwen - qwen/qwen3-coder-next:tee</title>
+    <updated>2026-12-26T16:33:17.604568+00:00</updated>
+    <content type="html">Provider: openrouter&lt;br/&gt;Model ID: qwen/qwen3-coder-next:tee&lt;br/&gt;Release Date: 2026-02-04&lt;br/&gt;Developer: qwen&lt;br/&gt;Status: active</content>
+    <category term="openrouter" label="provider"/>
+    <category term="qwen" label="developer"/>
+    <category term="qwen/qwen3-coder-next:tee" label="model_id"/>
+    <category term="2026-02-04" label="release_date"/>
+    <category term="active" label="status"/>
+    <published>2026-02-04T00:00:00+00:00</published>
   </entry>
 </feed>

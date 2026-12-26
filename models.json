@@ -8801,6 +8801,13 @@
   {
     "provider": "openrouter",
     "developer": "qwen",
+    "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "release_date": "2025-07-29",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
     "model_id": "qwen/qwen3-30b-a3b-thinking-2507",
     "release_date": "2025-08-28",
     "status": "active"
@@ -8886,6 +8893,13 @@
     "provider": "openrouter",
     "developer": "qwen",
     "model_id": "qwen/qwen3-coder-next",
+    "release_date": "2026-02-04",
+    "status": "active"
+  },
+  {
+    "provider": "openrouter",
+    "developer": "qwen",
+    "model_id": "qwen/qwen3-coder-next:tee",
     "release_date": "2026-02-04",
     "status": "active"
   },
